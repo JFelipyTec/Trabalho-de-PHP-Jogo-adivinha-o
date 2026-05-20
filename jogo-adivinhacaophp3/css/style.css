@@ -1,0 +1,75 @@
+/* css/style.css */
+
+/* Reset: Remove margens padrão que o navegador coloca sozinho */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Para que as bordas não aumentem o tamanho da caixa */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* O Fundo da Tela */
+body {
+    background-color: #f0f2f5; /* Cor de fundo cinza clara (Alterar aqui a cor do fundo) */
+    display: flex;
+    justify-content: center; /* Centraliza na horizontal */
+    align-items: center;     /* Centraliza na vertical */
+    height: 100vh;           /* Faz o fundo ocupar a tela inteira */
+}
+
+/* (Container) */
+.container {
+    background-color: #ffffff; /* Cor branca (Altere aqui a cor do cartão) */
+    padding: 30px;
+    border-radius: 12px;      /* Bordas arredondadas */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Sombra suave para dar profundidade */
+    width: 100%;
+    max-width: 400px;         /* Largura máxima do formulário */
+}
+
+/* Títulos */
+h2 {
+    text-align: center;
+    color: #333;              /* Cor do texto (Alterar aqui) */
+    margin-bottom: 20px;
+}
+
+/* Campos de Entrada (Inputs) */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;      /* Espaço entre um campo e outro */
+    border: 1px solid #ddd;   /* Borda fina cinza */
+    border-radius: 6px;       /* Bordas dos campos levemente arredondadas */
+    outline: none;            /* Remove a borda azul ao clicar */
+}
+
+/* Botão de Enviar */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; /* Cor verde (Alterar aqui a cor do botão) */
+    color: white;              /* Cor do texto do botão */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;           /* Muda a seta do mouse para a 'mãozinha':) */
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;          /* Deixa a mudança de cor suave */
+}
+
+button:hover {
+    background-color: #218838; /* Verde mais escuro quando passa o mouse */
+}
+
+/* Links (Para ir para Login/Cadastro) */
+p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+a {
+    color: #007bff;            /* Cor azul do link */
+    text-decoration: none;     /* Remove o sublinhado */
+}
